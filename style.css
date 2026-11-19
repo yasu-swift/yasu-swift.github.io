@@ -1,0 +1,9 @@
+body{margin:0;background:#14111a;color:#e8e2d4;font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;line-height:1.85}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{color:#e0b85a;font-size:1.6rem;margin:.2em 0 .6em}
+h2{color:#e0b85a;font-size:1.15rem;margin:2em 0 .4em;border-bottom:1px solid #4a3d24;padding-bottom:.2em}
+a{color:#9cc4ff}
+.sub{color:#a99f8c;font-size:.9rem}
+.card{background:#1f1a26;border:1px solid #4a3d24;border-radius:8px;padding:16px 18px;margin:14px 0}
+footer{color:#7d7566;font-size:.85rem;margin-top:48px}
+ul{padding-left:1.3em}
