@@ -1,0 +1,2 @@
+OWNERDOMAIN=yasu-swift.github.io
+ironsrc.com, 702483, DIRECT
